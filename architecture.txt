@@ -1,0 +1,9 @@
+database schema:
+
+users: id, name, email, phone, created_at, created_by.
+groups: id, name, created_at, created_by.
+group_members: user_id, group_id.
+expenses: id, group_id, paid_by(user_id), split_between(array of user_id), date, 
+settlements: id, group_id, from_user_id, to_user_id, amount, date,
+
+
